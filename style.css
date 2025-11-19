@@ -1,0 +1,115 @@
+/* ✅ Reset page defaults */
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background-color: #272424;
+  text-align: center;
+  color: #3c2837;
+}
+
+/* ✅ Headings and text colors */
+h1 {
+  color: rgb(242, 123, 12);
+}
+
+p {
+  color: rgb(242, 123, 12);
+  font-family: Helvetica;
+}
+
+h2 {
+  color: rgb(176, 247, 23);
+  font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+li {
+  color: rgb(255, 233, 250);
+  font-family: "mazurquica-vf", sans-serif;
+  font-variation-settings: "wght" 200;
+}
+
+/* ✅ Hero section (full screen background) */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;              /* full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(243, 239, 239);
+
+  background-image: url('skygreen.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;  /* keeps the image fixed while scrolling */
+  overflow: hidden;
+}
+
+/* ✅ Dark overlay for readability */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* ✅ Text container inside hero */
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ✅ Text styling */
+.hero-content h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ✅ Regular page content below hero */
+.main-content {
+  background-color: rgb(23, 23, 23); /* optional contrast background */
+  padding: 60px 20px;
+  color: rgba(255, 255, 255, 0.69);
+}
+.second-hero {
+  background-image: url('skygreen.jpg'); /* same image or use another one */
+  background-attachment: fixed;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+/* Two-column layout for the black section */
+.text-columns {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px; /* space between columns */
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.left-block,
+.right-block {
+  flex: 1;
+  min-width: 300px;
+  color: rgb(223, 239, 192);
+  font-family: Helvetica;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.centered {
+  text-align: center;
+  margin-top: 40px;
+  color: #fff;
+}
